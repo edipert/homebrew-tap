@@ -8,7 +8,7 @@ cask "herdall" do
   desc "Passive mission control & mobile companion for coding agents"
   homepage "https://herdall.dev"
 
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
   depends_on arch: :arm64
 
   app "Herdall.app"
